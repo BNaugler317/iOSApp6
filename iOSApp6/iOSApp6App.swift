@@ -1,14 +1,13 @@
-//
-//  iOSApp6App.swift
-//  iOSApp6
-//
-//  Created by Brandon Naugler on 2026-07-16.
-//
-
 import SwiftUI
+import FirebaseCore
 
 @main
 struct iOSApp6App: App {
+    
+    init() {
+        FirebaseApp.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()

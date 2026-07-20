@@ -6,8 +6,32 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		DF128451300D8B9500B9D21C /* GameCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF128450300D8B9500B9D21C /* GameCardView.swift */; };
+		DF128453300DA0A000B9D21C /* GameDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF128452300DA0A000B9D21C /* GameDetailView.swift */; };
+		DF128455300DAB8800B9D21C /* YouTubePlayerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF128454300DAB8800B9D21C /* YouTubePlayerView.swift */; };
+		DF12845A300DC1E500B9D21C /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = DF128459300DC1E500B9D21C /* FirebaseFirestore */; };
+		DF12845C300DC5EA00B9D21C /* FirebaseService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF12845B300DC5EA00B9D21C /* FirebaseService.swift */; };
+		DF12845E300DD55000B9D21C /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF12845D300DD55000B9D21C /* WelcomeView.swift */; };
+		DFC3343130092A77005FF5D6 /* Game.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC3343030092A77005FF5D6 /* Game.swift */; };
+		DFC3343330092AA4005FF5D6 /* GameResponse.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC3343230092AA4005FF5D6 /* GameResponse.swift */; };
+		DFC3343530092AD6005FF5D6 /* GameAPIService.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC3343430092AD6005FF5D6 /* GameAPIService.swift */; };
+		DFC3343730092B05005FF5D6 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC3343630092B05005FF5D6 /* GameViewModel.swift */; };
+		DFC3343930092B21005FF5D6 /* GameListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DFC3343830092B21005FF5D6 /* GameListView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		DF128450300D8B9500B9D21C /* GameCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameCardView.swift; sourceTree = "<group>"; };
+		DF128452300DA0A000B9D21C /* GameDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameDetailView.swift; sourceTree = "<group>"; };
+		DF128454300DAB8800B9D21C /* YouTubePlayerView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = YouTubePlayerView.swift; sourceTree = "<group>"; };
+		DF12845B300DC5EA00B9D21C /* FirebaseService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FirebaseService.swift; sourceTree = "<group>"; };
+		DF12845D300DD55000B9D21C /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
 		DFC3341730090C60005FF5D6 /* iOSApp6.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = iOSApp6.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		DFC3343030092A77005FF5D6 /* Game.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Game.swift; sourceTree = "<group>"; };
+		DFC3343230092AA4005FF5D6 /* GameResponse.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameResponse.swift; sourceTree = "<group>"; };
+		DFC3343430092AD6005FF5D6 /* GameAPIService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameAPIService.swift; sourceTree = "<group>"; };
+		DFC3343630092B05005FF5D6 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		DFC3343830092B21005FF5D6 /* GameListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameListView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -23,6 +47,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DF12845A300DC1E500B9D21C /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -32,6 +57,10 @@
 		DFC3340E30090C60005FF5D6 = {
 			isa = PBXGroup;
 			children = (
+				DFC3342F30092A35005FF5D6 /* Views */,
+				DFC3342E30092A22005FF5D6 /* ViewModels */,
+				DFC3342D30092A13005FF5D6 /* Services */,
+				DFC3342C300929F2005FF5D6 /* Models */,
 				DFC3341930090C60005FF5D6 /* iOSApp6 */,
 				DFC3341830090C60005FF5D6 /* Products */,
 			);
@@ -43,6 +72,44 @@
 				DFC3341730090C60005FF5D6 /* iOSApp6.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		DFC3342C300929F2005FF5D6 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				DFC3343030092A77005FF5D6 /* Game.swift */,
+				DFC3343230092AA4005FF5D6 /* GameResponse.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		DFC3342D30092A13005FF5D6 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				DFC3343430092AD6005FF5D6 /* GameAPIService.swift */,
+				DF12845B300DC5EA00B9D21C /* FirebaseService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		DFC3342E30092A22005FF5D6 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				DFC3343630092B05005FF5D6 /* GameViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		DFC3342F30092A35005FF5D6 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				DFC3343830092B21005FF5D6 /* GameListView.swift */,
+				DF128450300D8B9500B9D21C /* GameCardView.swift */,
+				DF128452300DA0A000B9D21C /* GameDetailView.swift */,
+				DF128454300DAB8800B9D21C /* YouTubePlayerView.swift */,
+				DF12845D300DD55000B9D21C /* WelcomeView.swift */,
+			);
+			path = Views;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -65,6 +132,7 @@
 			);
 			name = iOSApp6;
 			packageProductDependencies = (
+				DF128459300DC1E500B9D21C /* FirebaseFirestore */,
 			);
 			productName = iOSApp6;
 			productReference = DFC3341730090C60005FF5D6 /* iOSApp6.app */;
@@ -94,6 +162,9 @@
 			);
 			mainGroup = DFC3340E30090C60005FF5D6;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				DF128458300DC1E500B9D21C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = DFC3341830090C60005FF5D6 /* Products */;
 			projectDirPath = "";
@@ -119,6 +190,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				DFC3343730092B05005FF5D6 /* GameViewModel.swift in Sources */,
+				DF128451300D8B9500B9D21C /* GameCardView.swift in Sources */,
+				DFC3343930092B21005FF5D6 /* GameListView.swift in Sources */,
+				DF128453300DA0A000B9D21C /* GameDetailView.swift in Sources */,
+				DF12845E300DD55000B9D21C /* WelcomeView.swift in Sources */,
+				DFC3343530092AD6005FF5D6 /* GameAPIService.swift in Sources */,
+				DFC3343130092A77005FF5D6 /* Game.swift in Sources */,
+				DFC3343330092AA4005FF5D6 /* GameResponse.swift in Sources */,
+				DF12845C300DC5EA00B9D21C /* FirebaseService.swift in Sources */,
+				DF128455300DAB8800B9D21C /* YouTubePlayerView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -320,6 +401,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		DF128458300DC1E500B9D21C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.16.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		DF128459300DC1E500B9D21C /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = DF128458300DC1E500B9D21C /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = DFC3340F30090C60005FF5D6 /* Project object */;
 }

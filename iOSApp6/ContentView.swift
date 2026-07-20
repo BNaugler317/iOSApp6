@@ -3,19 +3,14 @@
 //  iOSApp6
 //
 //  Created by Brandon Naugler on 2026-07-16.
-//
-
+//API key a6aacdaa540f4985ab20015ab9bdfbd5
 import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
+        WelcomeView()
+        
+        
     }
 }
 
